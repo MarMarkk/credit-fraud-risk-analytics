@@ -1,0 +1,260 @@
+{
+  "best_model": "Random Forest",
+  "review_cost_default": 5.0,
+  "cost_at_review_5": {
+    "HistGradientBoosting": {
+      "cost@cost_opt": 2364.62,
+      "cost@f1_opt": 3210.5199999999995,
+      "alerts@cost_opt": 98,
+      "alerts@f1_opt": 84,
+      "fraud_blocked@cost_opt": 8770.310000000001,
+      "no_model_cost": 10644.93,
+      "savings_vs_no_model": 0.7778642038980059
+    },
+    "Random Forest": {
+      "cost@cost_opt": 2369.72,
+      "cost@f1_opt": 2363.71,
+      "alerts@cost_opt": 108,
+      "alerts@f1_opt": 86,
+      "fraud_blocked@cost_opt": 8815.21,
+      "no_model_cost": 10644.93,
+      "savings_vs_no_model": 0.77738510257935
+    },
+    "LR balanced (Ridge C=0.001)": {
+      "cost@cost_opt": 3026.5,
+      "cost@f1_opt": 2427.72,
+      "alerts@cost_opt": 240,
+      "alerts@f1_opt": 119,
+      "fraud_blocked@cost_opt": 8818.429999999998,
+      "no_model_cost": 10644.93,
+      "savings_vs_no_model": 0.7156862468799701
+    }
+  },
+  "alert_budget": [
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 10,
+      "alerts": 20,
+      "frauds_caught": 20,
+      "fraud_recall": 0.20408163265306123,
+      "dollars_caught": 1183.6399999999999,
+      "dollar_recall": 0.11119284015958769,
+      "precision": 1.0
+    },
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 25,
+      "alerts": 50,
+      "frauds_caught": 49,
+      "fraud_recall": 0.5,
+      "dollars_caught": 3572.1699999999996,
+      "dollar_recall": 0.33557477597316276,
+      "precision": 0.98
+    },
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 50,
+      "alerts": 100,
+      "frauds_caught": 85,
+      "fraud_recall": 0.8673469387755102,
+      "dollars_caught": 8715.220000000001,
+      "dollar_recall": 0.8187202734071526,
+      "precision": 0.85
+    },
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 100,
+      "alerts": 200,
+      "frauds_caught": 88,
+      "fraud_recall": 0.8979591836734694,
+      "dollars_caught": 8822.220000000001,
+      "dollar_recall": 0.828772006955424,
+      "precision": 0.44
+    },
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 200,
+      "alerts": 400,
+      "frauds_caught": 88,
+      "fraud_recall": 0.8979591836734694,
+      "dollars_caught": 8822.220000000001,
+      "dollar_recall": 0.828772006955424,
+      "precision": 0.22
+    },
+    {
+      "ranking": "by probability",
+      "alerts_per_day": 500,
+      "alerts": 1000,
+      "frauds_caught": 90,
+      "fraud_recall": 0.9183673469387755,
+      "dollars_caught": 9986.320000000002,
+      "dollar_recall": 0.9381292314745143,
+      "precision": 0.09
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 10,
+      "alerts": 20,
+      "frauds_caught": 13,
+      "fraud_recall": 0.1326530612244898,
+      "dollars_caught": 6138.5199999999995,
+      "dollar_recall": 0.5766613777638744,
+      "precision": 0.65
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 25,
+      "alerts": 50,
+      "frauds_caught": 32,
+      "fraud_recall": 0.32653061224489793,
+      "dollars_caught": 8343.41,
+      "dollar_recall": 0.783791908448435,
+      "precision": 0.64
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 50,
+      "alerts": 100,
+      "frauds_caught": 37,
+      "fraud_recall": 0.37755102040816324,
+      "dollars_caught": 8623.039999999999,
+      "dollar_recall": 0.8100607519260341,
+      "precision": 0.37
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 100,
+      "alerts": 200,
+      "frauds_caught": 43,
+      "fraud_recall": 0.4387755102040816,
+      "dollars_caught": 8742.61,
+      "dollar_recall": 0.82129332931264,
+      "precision": 0.215
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 200,
+      "alerts": 400,
+      "frauds_caught": 48,
+      "fraud_recall": 0.4897959183673469,
+      "dollars_caught": 9413.539999999999,
+      "dollar_recall": 0.8843214563177023,
+      "precision": 0.12
+    },
+    {
+      "ranking": "by expected loss (p x amount)",
+      "alerts_per_day": 500,
+      "alerts": 1000,
+      "frauds_caught": 73,
+      "fraud_recall": 0.7448979591836735,
+      "dollars_caught": 9970.78,
+      "dollar_recall": 0.936669381574139,
+      "precision": 0.073
+    }
+  ],
+  "calibration": {
+    "HistGradientBoosting": {
+      "brier_raw": 0.0004420697861317481,
+      "brier_isotonic": 0.0004131260886136066
+    },
+    "Random Forest": {
+      "brier_raw": 0.00037780898766819206,
+      "brier_isotonic": 0.00035310997596299526
+    },
+    "LR balanced (Ridge C=0.001)": {
+      "brier_raw": 0.0232810386884264,
+      "brier_isotonic": 0.0006477879419975271
+    }
+  },
+  "risk_tiers": [
+    {
+      "tier": "Low (<1%)",
+      "transactions": 56726,
+      "frauds": 10,
+      "amount_total": 4996512.37,
+      "fraud_dollars": 1822.71,
+      "fraud_rate": 0.00017628600641681063,
+      "share_of_all_fraud": 0.10204081632653061
+    },
+    {
+      "tier": "Medium (1-10%)",
+      "transactions": 126,
+      "frauds": 2,
+      "amount_total": 65057.77,
+      "fraud_dollars": 7.01,
+      "fraud_rate": 0.015873015873015872,
+      "share_of_all_fraud": 0.02040816326530612
+    },
+    {
+      "tier": "High (10-50%)",
+      "transactions": 24,
+      "frauds": 5,
+      "amount_total": 1776.57,
+      "fraud_dollars": 103.99,
+      "fraud_rate": 0.20833333333333334,
+      "share_of_all_fraud": 0.05102040816326531
+    },
+    {
+      "tier": "Critical (>=50%)",
+      "transactions": 86,
+      "frauds": 81,
+      "amount_total": 8714.75,
+      "fraud_dollars": 8711.22,
+      "fraud_rate": 0.9418604651162791,
+      "share_of_all_fraud": 0.826530612244898
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "V14",
+      "ap_drop_mean": 0.06678548046372376,
+      "ap_drop_std": 0.002535614671351144
+    },
+    {
+      "feature": "V17",
+      "ap_drop_mean": 0.019448634248443508,
+      "ap_drop_std": 0.002084428111819972
+    },
+    {
+      "feature": "V4",
+      "ap_drop_mean": 0.015971502165855966,
+      "ap_drop_std": 0.0024534496563239296
+    },
+    {
+      "feature": "V10",
+      "ap_drop_mean": 0.010828092686936885,
+      "ap_drop_std": 0.001174376669235251
+    },
+    {
+      "feature": "V12",
+      "ap_drop_mean": 0.00979870799133693,
+      "ap_drop_std": 0.0006747307497462385
+    },
+    {
+      "feature": "V1",
+      "ap_drop_mean": 0.008842082316557032,
+      "ap_drop_std": 0.0034090235124942234
+    },
+    {
+      "feature": "V16",
+      "ap_drop_mean": 0.007683279918766839,
+      "ap_drop_std": 0.0015027458527214442
+    },
+    {
+      "feature": "V11",
+      "ap_drop_mean": 0.006669278907477161,
+      "ap_drop_std": 0.0010233225867257256
+    },
+    {
+      "feature": "V18",
+      "ap_drop_mean": 0.005189012468094323,
+      "ap_drop_std": 0.00048186106881319384
+    },
+    {
+      "feature": "Amount",
+      "ap_drop_mean": 0.004173073569410823,
+      "ap_drop_std": 0.0008123214763309816
+    }
+  ],
+  "runtime_s": 34.2
+}
